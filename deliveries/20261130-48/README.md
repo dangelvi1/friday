@@ -56,3 +56,7 @@ Supported here: typed text, source-linked web/nearby search, bounded doctor book
 ## Validation and remaining live checks
 
 Checked with local synthetic providers, real browser UI tests, PGlite/PostgreSQL semantics, TypeScript, production Vite bundle and actual Linux PowerShell install/restore. No real Google, Twilio call, WhatsApp delivery or iOS alert was performed here. You must install/restart on the PC, then test your own phone first. Setup/Cloudflare/sender/template approval, real microphone permissions and iOS notifications require the corresponding live account/device.
+
+## Folder-wrapped download
+
+`FRIDAY-Appointments-WhatsApp-v48-Folder.zip` contains one top-level `FRIDAY-Appointments-WhatsApp-v48` folder with the same verified installer and payload. Extract this ZIP directly into `S:\AI\Fixing-Files-Folder`.
